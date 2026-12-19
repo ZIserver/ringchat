@@ -1,0 +1,68 @@
+{
+  "item": {
+    "id": "com.canopus.ringchat",
+    "restype": "quick_app",
+    "name": "环上交流",
+    "description": "说明：**依赖AstroLink模块**\\\n支持生成好友码，私信等基础功能\n使用前提：支持Canopus、AstroLink（魔改）的设备",
+    "preview": [
+      "media/28a7e055-072e-4deb-8014-622eadc3d71e.webp",
+      "media/af16a438-0ca8-4af5-906d-2b9419504064.webp",
+      "media/25e22c66-8f23-41f0-91a0-bab32a340a26.webp"
+    ],
+    "icon": "media/icon-final.png",
+    "cover": "media/1a9858b5-5d09-4fcf-96c3-69eca0bc719f.webp",
+    "author": [
+      {
+        "name": "zixuan",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电赞助",
+      "url": "https://ifdian.net/a/WeiMo12357",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {
+    "unlisted": {
+      "mode": "hidden"
+    },
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        }
+      ]
+    }
+  }
+}
