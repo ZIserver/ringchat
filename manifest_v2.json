@@ -27,29 +27,39 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.1",
-      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
-      "versionCode": 2
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
     },
     "xmb11nfc": {
-      "version": "0.1.1",
-      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
-      "versionCode": 2
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
     },
     "xmb11": {
-      "version": "0.1.1",
-      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
-      "versionCode": 2
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
     },
     "xmb10nfc": {
-      "version": "0.1.1",
-      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
-      "versionCode": 2
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
     },
     "xmb10": {
-      "version": "0.1.1",
-      "file_name": "downloads/com.canopus.ringchat.release.0.1.1.rpk",
-      "versionCode": 2
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
+    },
+    "xmb10p": {
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
+    },
+    "xmb9p": {
+      "version": "0.1.11",
+      "file_name": "downloads/ringchat-band9.rpk",
+      "versionCode": 12
     }
   },
   "ext": {
