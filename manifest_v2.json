@@ -2,12 +2,20 @@
   "item": {
     "id": "top.zhsdev.ringchat",
     "restype": "quick_app",
-    "name": "环上交流",
+    "name": "环间交流",
     "description": "说明：**依赖AstroLink模块**\\\n支持生成好友码，私信等基础功能\n使用前提：支持Canopus、AstroLink（魔改）的设备",
     "preview": [
-      "media/28a7e055-072e-4deb-8014-622eadc3d71e.webp",
-      "media/af16a438-0ca8-4af5-906d-2b9419504064.webp",
-      "media/25e22c66-8f23-41f0-91a0-bab32a340a26.webp"
+      "media/01-home.png",
+      "media/02-chat.png",
+      "media/03-add-friend.png",
+      "media/04-settings.png",
+      "media/05-profile.png",
+      "media/06-menu.png",
+      "media/07-friend.png",
+      "media/01-pro-home.png",
+      "media/02-pro-chat.png",
+      "media/03-pro-add.png",
+      "media/04-pro-settings.png"
     ],
     "icon": "media/icon-final.png",
     "cover": "media/c7d85aac-2464-4787-80be-d9987738e6e61212.webp",
