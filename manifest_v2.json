@@ -1,6 +1,6 @@
 {
   "item": {
-    "id": "com.canopus.ringchat",
+    "id": "top.zhsdev.ringchat",
     "restype": "quick_app",
     "name": "环上交流",
     "description": "说明：**依赖AstroLink模块**\\\n支持生成好友码，私信等基础功能\n使用前提：支持Canopus、AstroLink（魔改）的设备",
@@ -27,45 +27,42 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     },
     "xmb11nfc": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     },
     "xmb11": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     },
     "xmb10nfc": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     },
     "xmb10": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     },
     "xmb10p": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     },
     "xmb9p": {
-      "version": "0.1.11",
-      "file_name": "downloads/ringchat-band9.rpk",
-      "versionCode": 12
+      "version": "0.1.26",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
+      "versionCode": 27
     }
   },
   "ext": {
-    "unlisted": {
-      "mode": "hidden"
-    },
     "bundledResources": {
       "recommended": [
         {
