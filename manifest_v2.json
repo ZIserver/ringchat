@@ -3,7 +3,7 @@
     "id": "top.zhsdev.ringchat",
     "restype": "quick_app",
     "name": "环间交流",
-    "description": "环间交流，一个UI美观，功能强大的交流快应用\\\n支持以下功能：\n- 扫描附近好友，添加好友\n- 文字沟通，采用蓝牙\n- 多手环中继沟通，理论可超越直连距离\n\n提醒：本快应用需要**Canopus管理器**及**AstroLink模块**\\\n其中AstroLink本快应用推荐使用**\"环间交流\"作者魔改版本**\\\n本人第一次做快应用不喜勿喷，可在评论留下建议和问题",
+    "description": "环间交流，一个UI美观，功能强大的交流快应用\n支持以下功能：\n\n- 扫描附近好友，添加好友\n- 文字沟通，采用蓝牙\n- 多手环中继沟通，理论可超越直连距离\n\n提醒：本快应用需要**Canopus管理器**及**AstroLink模块**\n其中AstroLink本快应用推荐使用**环间交流作者魔改版本**\n官方QQ群：**777412198** \n本人第一次做快应用不喜勿喷，可在评论留下建议和问题",
     "preview": [
       "media/c7d85aac-2464-4787-80be-d9987738e6e61212.webp",
       "media/01-home.png",
@@ -32,14 +32,23 @@
       "title": "爱发电赞助",
       "url": "https://ifdian.net/a/WeiMo12357",
       "icon": "globe"
+    },
+    {
+      "title": "官方QQ群",
+      "url": "https://qm.qq.com/q/ueOpWrSrzq",
+      "icon": "chat-circle"
     }
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
@@ -47,10 +56,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
@@ -58,10 +71,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
@@ -69,10 +86,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
@@ -80,10 +101,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
@@ -91,10 +116,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
@@ -102,10 +131,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.1.33",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
-      "versionCode": 34,
+      "version": "0.1.47",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.47.rpk",
+      "versionCode": 48,
       "updatelogs": [
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\\\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更))\\\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\\\n本版本主要以修复为主，无新增内容"
+        },
         {
           "version": "0.1.33",
           "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
