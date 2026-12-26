@@ -3,7 +3,7 @@
     "id": "top.zhsdev.ringchat",
     "restype": "quick_app",
     "name": "环间交流",
-    "description": "环间交流，一个UI美观，功能强大的交流快应用\\\n支持以下功能：\\\n- 扫描附近好友，添加好友\n- 文字沟通，采用蓝牙\n- 多手环中继沟通，理论可超越直连距离\n\n*提醒：本快应用需要**Canopus管理器**及**AstroLink模块**\\\n其中AstroLink本快应用推荐使用**\"环间交流\"作者魔改版本**\\\n本人第一次做快应用不喜勿喷，可在评论留下建议和问题",
+    "description": "环间交流，一个UI美观，功能强大的交流快应用\\\n支持以下功能：\\\n- 扫描附近好友，添加好友\n- 文字沟通，采用蓝牙\n- 多手环中继沟通，理论可超越直连距离\n\n提醒：本快应用需要**Canopus管理器**及**AstroLink模块**\\\n其中AstroLink本快应用推荐使用**\"环间交流\"作者魔改版本**\\\n本人第一次做快应用不喜勿喷，可在评论留下建议和问题",
     "preview": [
       "media/c7d85aac-2464-4787-80be-d9987738e6e61212.webp",
       "media/01-home.png",
@@ -36,47 +36,89 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     },
     "xmb11": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     },
     "xmb10": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "0.1.26",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.26.rpk",
-      "versionCode": 27
+      "version": "0.1.33",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.33.rpk",
+      "versionCode": 34,
+      "updatelogs": [
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\\\nFIX 修复键盘预选选项只显示30个的问题\\\nCHANGE 更新了版本号\\\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
     }
   },
   "ext": {
     "bundledResources": {
       "recommended": [
         {
-          "type": "resource",
-          "id": "astrolink"
+          "type": "plugin",
+          "id": "环间交流配套插件"
         }
       ]
     }
