@@ -172,14 +172,5 @@
       ]
     }
   },
-  "ext": {
-    "bundledResources": {
-      "recommended": [
-        {
-          "type": "plugin",
-          "id": "环间交流配套插件"
-        }
-      ]
-    }
-  }
+  "ext": {}
 }
