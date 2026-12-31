@@ -40,10 +40,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
@@ -59,10 +63,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
@@ -78,10 +86,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
@@ -97,10 +109,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
@@ -116,10 +132,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
@@ -135,10 +155,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
@@ -154,10 +178,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.1.53",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.53.rpk",
-      "versionCode": 54,
+      "version": "0.1.57",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.57.rpk",
+      "versionCode": 58,
       "updatelogs": [
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
         {
           "version": "0.1.53",
           "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
