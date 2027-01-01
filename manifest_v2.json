@@ -320,5 +320,14 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "环聊同步器"
+        }
+      ]
+    }
+  }
 }
