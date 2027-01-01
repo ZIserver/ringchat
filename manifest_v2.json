@@ -3,7 +3,7 @@
     "id": "top.zhsdev.ringchat",
     "restype": "quick_app",
     "name": "环聊",
-    "description": "**环聊**（原环间交流），一个UI美观，功能强大的沟通快应用\n支持以下功能：\n\n- 扫描附近好友，添加好友\n- 文字沟通，采用蓝牙\n- 多手环中继沟通，理论可超越直连距离\n\n支持型号列表: \n\n| 设备型号 | 支持固件 |\n|---|---|\n| 小米手环 9 / NFC | 3.1.32、3.1.35 |\n| 小米手环 9 Pro | 3.1.190 |\n| 小米手环 10 | 3.1.28、3.1.33 |\n| 小米手环 10 Pro | 3.101.036、3.101.043、4.103.053、4.103.060 |\n| 小米手环 11 | 4.100.139、4.100.155、4.100.179、4.100.211、4.100.230 |\n\n提醒：本快应用需要**Canopus管理器**及**AstroLink模块**\\\n其中AstroLink本快应用推荐使用**环聊作者魔改版本**\\\n官方QQ群：**777412198** \\\n魔改模块需要前往\"环聊同步器\"插件安装，原版AstroLink无法使用环聊\\\n本人第一次做快应用不喜勿喷，可在评论留下建议和问题",
+    "description": "**环聊**（原环间交流），一个UI美观，功能强大的沟通快应用\n支持以下功能：\n\n- 扫描附近好友，添加好友\n- 文字沟通，采用蓝牙\n- 多手环中继沟通，理论可超越直连距离\n\n支持型号列表: \n\n| 设备型号 | 支持固件 |\n|---|---|\n| 小米手环 9 / NFC | 3.1.32、3.1.35 |\n| 小米手环 9 Pro | 3.1.190 |\n| 小米手环 10 | 3.1.28、3.1.33 |\n| 小米手环 10 Pro | 3.101.036、3.101.043、4.103.053、4.103.060 |\n| 小米手环 11 | 4.100.139、4.100.155、4.100.179、4.100.211、4.100.230 |\n| REDMI Watch 6 | 3.100.043 |\n\n提醒：本快应用需要**Canopus管理器**及**AstroLink模块**\\\n其中AstroLink本快应用推荐使用**环聊作者魔改版本**\\\n官方QQ群：**777412198** \\\n魔改模块需要前往\"环聊同步器\"插件安装，原版AstroLink无法使用环聊\\\n本人第一次做快应用不喜勿喷，可在评论留下建议和问题",
     "preview": [
       "media/环聊.webp",
       "media/免责声明.webp",
@@ -40,10 +40,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
@@ -71,10 +75,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
@@ -102,10 +110,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
@@ -133,10 +145,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
@@ -164,10 +180,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
@@ -195,10 +215,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
@@ -226,10 +250,49 @@
       ]
     },
     "xmb9p": {
-      "version": "0.1.59",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.59.rpk",
-      "versionCode": 60,
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
+        {
+          "version": "0.1.59",
+          "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
+        },
+        {
+          "version": "0.1.58",
+          "content": "FIX修复了个别情况下显示的好友码与实际连接身份不一致的问题"
+        },
+        {
+          "version": "0.1.57",
+          "content": "首先祝大家新年快乐，希望大家在新的一年心想事成，万事如意，身体健康，阖家欢乐！也希望我们可以制作出更多更好的作品！！\nFix 修复了页面高度过高导致在非 9 屏幕上会导致首页面按钮自由滚动\nFix 修复了头像上传到 Cache 目录的问题\n更新后最好重新上传一次头像！"
+        },
+        {
+          "version": "0.1.53",
+          "content": "Fix 修复了 Pro 系列键盘显示问题\nFix 修复了 Pro 头像上传 UI 错位 bug\nFix 疑似修复了内存持续增长导致死机重启问题\nChange 改名为环聊 原名：环间交流\n本版本依旧修复为主，无新功能"
+        },
+        {
+          "version": "0.1.47",
+          "content": "FIX 修复无法添加好友的问题(需搭配模块一起更)\nFIX 修复无法自动删除附近的人最后一位(神器问题，竟让我不知如何表达,需搭配模块一起更)\nFIX 修复系统通知使用Canopus Logo而不是环间交流的Bug(需搭配模块一起更)\n本版本主要以修复为主，无新增内容"
+        },
+        {
+          "version": "0.1.33",
+          "content": "NEW 增加头像上传逻辑\nFIX 修复键盘预选选项只显示30个的问题\nCHANGE 更新了版本号\n通知：快应用配套插件已上架官方源可搜索:环间交流配套插件 下载获取"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "0.1.60",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
+      "versionCode": 61,
+      "updatelogs": [
+        {
+          "version": "0.1.60",
+          "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
+        },
         {
           "version": "0.1.59",
           "content": "FIX 修复了附近好友列表中设备可能刚出现又消失的问题\nCHANGE 更改了未连接好友的离线判定时间，由 3 秒延长至 5 秒\nCHANGE 更新了已连接好友的在线状态逻辑，避免因短暂无广播被误删"
