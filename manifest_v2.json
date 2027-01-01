@@ -40,10 +40,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -75,10 +79,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -110,10 +118,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -145,10 +157,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -180,10 +196,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -215,10 +235,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -250,10 +274,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
@@ -285,10 +313,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.1.60",
-      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.60.rpk",
-      "versionCode": 61,
+      "version": "0.1.65",
+      "file_name": "downloads/top.zhsdev.ringchat.release.0.1.65.rpk",
+      "versionCode": 66,
       "updatelogs": [
+        {
+          "version": "0.1.65",
+          "content": "FIX 修复了屏幕适配逻辑，修复对REDMI Watch 6的适配\nFIX 修复了适配REDMI Watch 6 导致其他机型UI错乱\n终于修好了，奖励自己一瓶汽水~"
+        },
         {
           "version": "0.1.60",
           "content": "NEW 更新了屏幕适配逻辑，新增对 REDMI Watch 6 的适配\nCHANGE 更改了列表、菜单、聊天、好友资料、设置、个人资料、关于和头像同步页面的布局，使其适配 REDMI Watch 6 的宽屏\nCHANGE 更改了输入法布局，REDMI Watch 6 上使用更紧凑的键盘并保留更多可用空间\nKEEP 保持其他机型的键盘尺寸不变\n本次更新新增对REDMI Watch 6支持，模块同步更新"
